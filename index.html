@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Portfolio</title>
+
+  <!-- CDN Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Link CSS eksternal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="min-h-full">
+  <main class="min-h-full">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 shadow-sm">
+      <div class="max-w-6xl mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <div class="text-2xl font-bold text-gray-800" id="nav-name">Fawaz Abdul Aziz</div>
+          <div class="hidden md:flex space-x-8">
+            <a href="#home" class="nav-link text-gray-600 hover:text-blue-500">Home</a>
+            <a href="#about" class="nav-link text-gray-600 hover:text-blue-500">About</a>
+            <a href="#projects" class="nav-link text-gray-600 hover:text-blue-500">Projects</a>
+            <a href="#skills" class="nav-link text-gray-600 hover:text-blue-500">Skills</a>
+            <a href="#certificate" class="nav-link text-gray-600 hover:text-blue-500">Certificate</a>
+            <a href="#contact" class="nav-link text-gray-600 hover:text-blue-500">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg min-h-full flex items-center justify-center text-white py-32">
+      <div class="text-center px-6 fade-in">
+        <h1 class="text-5xl md:text-7xl font-bold mb-6" id="hero-name">Fawaz Abdul Aziz</h1>
+        <h2 class="text-2xl md:text-3xl mb-8 text-blue-100" id="hero-title">Web Junior Developer</h2>
+        <p class="text-xl mb-12 max-w-2xl mx-auto text-blue-50" id="hero-tagline">
+          Creating beautiful, responsive web experiences with modern technologies and clean code
+        </p>
+        <div class="space-x-4">
+          <a href="#projects" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition-colors">View My Work</a>
+          <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition-colors">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 bg-gray-50">
+      <div class="max-w-5xl mx-auto px-6 lg:px-8">
+    <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">About Me</h2>
+
+    <div class="flex flex-col md:flex-row items-center gap-10">
+      <!-- Foto profil -->
+      <div class="w-48 h-48 rounded-full overflow-hidden shadow-lg flex-shrink-0">
+        <img src="images/fawaz.png" alt="Foto Fawaz Abdul Aziz" class="w-full h-full object-cover">
+      </div>
+
+      <!-- Deskripsi diri -->
+      <div class="flex-1">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">Fawaz Abdul Aziz</h3>
+        <p class="text-gray-700 leading-relaxed mb-4">
+          I am a student at <strong>Bina Sarana Informatika University</strong>, majoring in 
+          <strong>Informatics</strong>, class of 2020. I have a strong interest in 
+          <strong>web development</strong> and <strong>data analysis</strong>.
+        </p>
+        <p class="text-gray-700 leading-relaxed mb-4">
+          I completed an internship at <strong>PT Kilang Pertamina Internasional RU VI Balongan</strong>, 
+          where I developed a web-based employee overtime reporting application using 
+          <strong>CodeIgniter 3</strong>. I also interned at <strong>KPP Pratama Jakarta Kalideres</strong>, 
+          focusing on data entry and tax document archiving using Microsoft Excel and Word.
+        </p>
+        <p class="text-gray-700 leading-relaxed mb-4">
+          I am known for being detail-oriented, disciplined, and eager to learn new things. 
+          My goal is to become an IT professional who can create impactful digital solutions 
+          for society.
+        </p>
+        <p class="text-gray-700 leading-relaxed">
+          Outside of technology, I enjoy <strong>creating bus trip videos</strong> and 
+          <strong>bus photography</strong> — hobbies that allow me to express my creativity.
+        </p>
+      </div>
+    </div>
+  </div>
+    </section>
+
+    <!-- Projects -->
+     <section id="projects" class="py-20 gradient-bg text-white">
+  <div class="max-w-6xl mx-auto px-6 lg:px-8 text-center">
+    <h2 class="text-3xl font-bold text-gray-800 mb-6 text-white">Projects</h2>
+    <p class="text-gray-600 mb-12 text-white">
+      This project was developed during my internship at PT Kilang Pertamina Internasional RU VI Balongan.
+      I worked on a web-based overtime reporting system using CodeIgniter 3 to manage employee overtime data.
+    </p>
+
+    <!-- Wrapper -->
+    <div class="relative">
+      <!-- Tombol kiri -->
+      <button id="prevProject" class="absolute left-0 top-1/2 transform -translate-y-1/2 bg-purple-600 text-white p-3 rounded-full hover:bg-purple-700 z-10">
+        &#10094;
+      </button>
+
+      <!-- Container Scroll -->
+      <div id="projectSlider" class="flex overflow-x-auto scroll-smooth no-scrollbar space-x-6 px-10 cursor-grab">
+        <!-- Card -->
+        <div class="flex-none bg-white rounded-2xl shadow hover:shadow-xl transition p-4 w-80 cursor-pointer" onclick="openProjectModal('images/PKL1.png')">
+          <img src="images/PKL1.png" alt="Login & Dashboard" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="font-semibold text-lg text-gray-800 mb-2">Login & Register</h3>
+        </div>
+
+        <div class="flex-none bg-white rounded-2xl shadow hover:shadow-xl transition p-4 w-80 cursor-pointer" onclick="openProjectModal('images/PKL2.png')">
+          <img src="images/PKL2.png" alt="Overtime Input Form" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="font-semibold text-lg text-gray-800 mb-2">Dashboard</h3>
+        </div>
+
+        <div class="flex-none bg-white rounded-2xl shadow hover:shadow-xl transition p-4 w-80 cursor-pointer" onclick="openProjectModal('images/PKL3.png')">
+          <img src="images/PKL3.png" alt="Report Page" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="font-semibold text-lg text-gray-800 mb-2">Menu Dashboard</h3>
+        </div>
+
+        <div class="flex-none bg-white rounded-2xl shadow hover:shadow-xl transition p-4 w-80 cursor-pointer" onclick="openProjectModal('images/PKL4.png')">
+          <img src="images/PKL4.png" alt="Database Management" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="font-semibold text-lg text-gray-800 mb-2">Data Realisasi Lembur</h3>
+        </div>
+
+        <div class="flex-none bg-white rounded-2xl shadow hover:shadow-xl transition p-4 w-80 cursor-pointer" onclick="openProjectModal('images/PKL5.png')">
+          <img src="images/PKL5.png" alt="Responsive Design" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="font-semibold text-lg text-gray-800 mb-2">Data Status Lembur</h3>
+        </div>
+
+        <div class="flex-none bg-white rounded-2xl shadow hover:shadow-xl transition p-4 w-80 cursor-pointer" onclick="openProjectModal('images/PKL6.png')">
+          <img src="images/PKL6.png" alt="Responsive Design" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="font-semibold text-lg text-gray-800 mb-2">Status Pengajuan Lembur</h3>
+        </div>
+
+        <div class="flex-none bg-white rounded-2xl shadow hover:shadow-xl transition p-4 w-80 cursor-pointer" onclick="openProjectModal('images/PKL7.png')">
+          <img src="images/PKL7.png" alt="Responsive Design" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="font-semibold text-lg text-gray-800 mb-2">Status Pengajuan Lembur</h3>
+        </div>
+
+        <div class="flex-none bg-white rounded-2xl shadow hover:shadow-xl transition p-4 w-80 cursor-pointer" onclick="openProjectModal('images/PKL8.png')">
+          <img src="images/PKL8.png" alt="Responsive Design" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="font-semibold text-lg text-gray-800 mb-2">Detail Pengajuan Lembur</h3>
+        </div>
+      </div>
+
+      <!-- Tombol kanan -->
+      <button id="nextProject" class="absolute right-0 top-1/2 transform -translate-y-1/2 bg-purple-600 text-white p-3 rounded-full hover:bg-purple-700 z-10">
+        &#10095;
+      </button>
+    </div>
+  </div>
+
+  <!-- Popup Modal -->
+  <div id="projectModal" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center hidden z-50">
+    <div class="relative">
+      <img id="projectModalImage" src="" class="max-w-3xl max-h-[80vh] rounded-lg shadow-2xl">
+      <button onclick="closeProjectModal()" class="absolute top-3 right-3 text-white text-3xl font-bold hover:text-purple-400 transition">&times;</button>
+    </div>
+  </div>
+</section>
+
+<!-- JS -->
+<script>
+  const slider = document.getElementById('projectSlider');
+  const next = document.getElementById('nextProject');
+  const prev = document.getElementById('prevProject');
+
+  // Geser dengan tombol
+  next.addEventListener('click', () => {
+    slider.scrollBy({ left: 400, behavior: 'smooth' });
+  });
+
+  prev.addEventListener('click', () => {
+    slider.scrollBy({ left: -400, behavior: 'smooth' });
+  });
+
+  // Geser dengan mouse (drag)
+  let isDown = false;
+  let startX;
+  let scrollLeft;
+
+  slider.addEventListener('mousedown', (e) => {
+    isDown = true;
+    slider.classList.add('grabbing');
+    startX = e.pageX - slider.offsetLeft;
+    scrollLeft = slider.scrollLeft;
+  });
+
+  slider.addEventListener('mouseleave', () => {
+    isDown = false;
+    slider.classList.remove('grabbing');
+  });
+
+  slider.addEventListener('mouseup', () => {
+    isDown = false;
+    slider.classList.remove('grabbing');
+  });
+
+  slider.addEventListener('mousemove', (e) => {
+    if (!isDown) return;
+    e.preventDefault();
+    const x = e.pageX - slider.offsetLeft;
+    const walk = (x - startX) * 1.5;
+    slider.scrollLeft = scrollLeft - walk;
+  });
+
+  // Swipe di HP
+  let touchStartX = 0;
+  slider.addEventListener('touchstart', (e) => {
+    touchStartX = e.touches[0].clientX;
+  });
+  slider.addEventListener('touchmove', (e) => {
+    const touchEndX = e.touches[0].clientX;
+    const walk = (touchStartX - touchEndX) * 1.5;
+    slider.scrollLeft += walk;
+    touchStartX = touchEndX;
+  });
+
+  // Popup modal
+  function openProjectModal(src) {
+    document.getElementById('projectModalImage').src = src;
+    document.getElementById('projectModal').classList.remove('hidden');
+  }
+
+  function closeProjectModal() {
+    document.getElementById('projectModal').classList.add('hidden');
+  }
+
+  document.getElementById('projectModal').addEventListener('click', (e) => {
+    if (e.target === e.currentTarget) closeProjectModal();
+  });
+</script>
+
+<style>
+  /* Hilangkan scrollbar horizontal */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .grabbing {
+    cursor: grabbing;
+  }
+</style>
+
+
+    <!-- Skills -->
+    <section id="skills" class="py-20 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6 lg:px-8 text-center">
+    <h2 class="text-3xl font-bold text-gray-800 mb-6">Skills</h2>
+    <p class="text-gray-600 mb-12">
+      Here are some of the technical and professional skills I’ve developed through my studies and internships.
+    </p>
+
+    <!-- Skill Categories -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 text-left">
+
+      <!-- Technical Skills -->
+      <div>
+        <h3 class="text-2xl font-semibold text-gray-800 mb-6">Technical Skills</h3>
+
+        <div class="mb-5">
+          <div class="flex justify-between mb-1">
+            <span class="font-medium text-gray-700">HTML & CSS</span>
+            <span class="text-purple-600 font-semibold">90%</span>
+          </div>
+          <div class="w-full bg-gray-200 rounded-full h-3">
+            <div class="progress-bar bg-purple-600 h-3 rounded-full" data-skill="90"></div>
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <div class="flex justify-between mb-1">
+            <span class="font-medium text-gray-700">PHP (CodeIgniter 3)</span>
+            <span class="text-purple-600 font-semibold">85%</span>
+          </div>
+          <div class="w-full bg-gray-200 rounded-full h-3">
+            <div class="progress-bar bg-purple-600 h-3 rounded-full" data-skill="85"></div>
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <div class="flex justify-between mb-1">
+            <span class="font-medium text-gray-700">JavaScript</span>
+            <span class="text-purple-600 font-semibold">75%</span>
+          </div>
+          <div class="w-full bg-gray-200 rounded-full h-3">
+            <div class="progress-bar bg-purple-600 h-3 rounded-full" data-skill="75"></div>
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <div class="flex justify-between mb-1">
+            <span class="font-medium text-gray-700">Python (Data Analysis)</span>
+            <span class="text-purple-600 font-semibold">70%</span>
+          </div>
+          <div class="w-full bg-gray-200 rounded-full h-3">
+            <div class="progress-bar bg-purple-600 h-3 rounded-full" data-skill="70"></div>
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <div class="flex justify-between mb-1">
+            <span class="font-medium text-gray-700">SQL & Database Design</span>
+            <span class="text-purple-600 font-semibold">80%</span>
+          </div>
+          <div class="w-full bg-gray-200 rounded-full h-3">
+            <div class="progress-bar bg-purple-600 h-3 rounded-full" data-skill="80"></div>
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <div class="flex justify-between mb-1">
+            <span class="font-medium text-gray-700">Laravel 11</span>
+            <span class="text-purple-600 font-semibold">60%</span>
+          </div>
+          <div class="w-full bg-gray-200 rounded-full h-3">
+            <div class="progress-bar bg-purple-600 h-3 rounded-full" data-skill="60"></div>
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <div class="flex justify-between mb-1">
+            <span class="font-medium text-gray-700">Microsoft Word</span>
+            <span class="text-purple-600 font-semibold">80%</span>
+          </div>
+          <div class="w-full bg-gray-200 rounded-full h-3">
+            <div class="progress-bar bg-purple-600 h-3 rounded-full" data-skill="80"></div>
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <div class="flex justify-between mb-1">
+            <span class="font-medium text-gray-700">Microsoft Excel</span>
+            <span class="text-purple-600 font-semibold">60%</span>
+          </div>
+          <div class="w-full bg-gray-200 rounded-full h-3">
+            <div class="progress-bar bg-purple-600 h-3 rounded-full" data-skill="60"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Soft Skills -->
+      <div>
+        <h3 class="text-2xl font-semibold text-gray-800 mb-6">Soft Skills</h3>
+
+        <div class="mb-5">
+          <div class="flex items-center mb-2">
+            <i class="fas fa-users text-purple-600 mr-3"></i>
+            <span class="font-medium text-gray-700">Team Collaboration</span>
+          </div>
+          <p class="text-gray-600 text-sm">Experienced in working with teams during internship projects and group assignments.</p>
+        </div>
+
+        <div class="mb-5">
+          <div class="flex items-center mb-2">
+            <i class="fas fa-lightbulb text-purple-600 mr-3"></i>
+            <span class="font-medium text-gray-700">Problem Solving</span>
+          </div>
+          <p class="text-gray-600 text-sm">Able to identify and solve technical issues efficiently during system development.</p>
+        </div>
+
+        <div class="mb-5">
+          <div class="flex items-center mb-2">
+            <i class="fas fa-clock text-purple-600 mr-3"></i>
+            <span class="font-medium text-gray-700">Time Management</span>
+          </div>
+          <p class="text-gray-600 text-sm">Accustomed to meeting deadlines and prioritizing tasks effectively.</p>
+        </div>
+
+        <div class="mb-5">
+          <div class="flex items-center mb-2">
+            <i class="fas fa-comments text-purple-600 mr-3"></i>
+            <span class="font-medium text-gray-700">Communication</span>
+          </div>
+          <p class="text-gray-600 text-sm">Good verbal and written communication, especially in project documentation and teamwork.</p>
+        </div>
+
+        <div class="mb-5">
+          <div class="flex items-center mb-2">
+            <i class="fas fa-book text-purple-600 mr-3"></i>
+            <span class="font-medium text-gray-700">Continuous Learning</span>
+          </div>
+          <p class="text-gray-600 text-sm">Always eager to learn new technologies and improve my programming skills.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Font Awesome (for icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Animation Script -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const progressBars = document.querySelectorAll(".progress-bar");
+
+  function animateBars() {
+    progressBars.forEach(bar => {
+      const barTop = bar.getBoundingClientRect().top;
+      const windowHeight = window.innerHeight;
+
+      if (barTop < windowHeight - 100 && !bar.classList.contains("filled")) {
+        bar.classList.add("filled");
+        const skillLevel = bar.getAttribute("data-skill");
+        bar.style.transition = "width 1.5s ease-in-out";
+        bar.style.width = skillLevel + "%";
+      }
+    });
+  }
+
+  window.addEventListener("scroll", animateBars);
+  animateBars();
+});
+</script>
+
+
+    <!-- Certificate -->
+    <section id="certificate" class="py-20 gradient-bg text-white">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8 text-center">
+    <h2 class="text-3xl font-bold text-gray-800 mb-6 text-white">Certificate</h2>
+    <p class="text-gray-600 mb-10 text-white">
+      A collection of certifications I have achieved to strengthen my technical and professional skills.
+    </p>
+
+    <!-- Wrapper for slider with relative position -->
+    <div class="relative">
+      <!-- Slider Container (with scrollable area) -->
+      <div id="certificateSlider"
+           class="flex overflow-x-auto scroll-smooth space-x-6 pb-4 no-scrollbar">
+        
+        <!-- Certificate Item -->
+        <div class="flex-none w-72 bg-white rounded-xl shadow-md hover:shadow-lg cursor-pointer overflow-hidden transform hover:scale-105 transition-all"
+             onclick="openPopup(this.querySelector('img').src)">
+          <img src="images/SertifikatAnalisProgram.jpg" alt="Certificate 1" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-gray-800 text-lg">Software Development Program Analyst</h3>
+            <p class="text-gray-500 text-sm">The Program Analyst certificate was obtained after I took the exam organized by BNSP (National Professional Certification Agency) and UBSI (Bina Sarana Informatika University), by analyzing errors or bugs on a website, which took place in January 2024.</p>
+          </div>
+        </div>
+
+        <div class="flex-none w-72 bg-white rounded-xl shadow-md hover:shadow-lg cursor-pointer overflow-hidden transform hover:scale-105 transition-all"
+             onclick="openPopup(this.querySelector('img').src)">
+          <img src="images/SertifikatWebJunior.jpg" alt="Certificate 2" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-gray-800 text-lg">Junior Web Development</h3>
+            <p class="text-gray-500 text-sm">The junior web development certificate was obtained after I took the exam organized by BNSP (National Professional Certification Agency) by creating a simple school website using the Laravel11 framework, which was conducted in July 2024.</p>
+          </div>
+        </div>
+
+        <div class="flex-none w-72 bg-white rounded-xl shadow-md hover:shadow-lg cursor-pointer overflow-hidden transform hover:scale-105 transition-all"
+             onclick="openPopup(this.querySelector('img').src)">
+          <img src="images/SertifikatMikrotikMTCNA.jpg" alt="Certificate 3" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-gray-800 text-lg">Mikrotik MTCNA</h3>
+            <p class="text-gray-500 text-sm">Mikrotik MTCNA in July 2024.</p>
+          </div>
+        </div>
+
+        <div class="flex-none w-72 bg-white rounded-xl shadow-md hover:shadow-lg cursor-pointer overflow-hidden transform hover:scale-105 transition-all"
+             onclick="openPopup(this.querySelector('img').src)">
+          <img src="images/SertifikatTOEFL.jpg" alt="Certificate 4" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-gray-800 text-lg">TOEFL Prediction Test</h3>
+            <p class="text-gray-500 text-sm">TOEFL Prediction Test in August 2024</p>
+          </div>
+        </div>
+
+        <div class="flex-none w-72 bg-white rounded-xl shadow-md hover:shadow-lg cursor-pointer overflow-hidden transform hover:scale-105 transition-all"
+             onclick="openPopup(this.querySelector('img').src)">
+          <img src="images/SertifikatKeikutsertaanMSIBNFAcademy.jpg" alt="Certificate 5" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-gray-800 text-lg">MSIB Batch-6 Participants</h3>
+            <p class="text-gray-500 text-sm">MSIB Batch-6 participants from February to July 2024</p>
+          </div>
+        </div>
+
+        <div class="flex-none w-72 bg-white rounded-xl shadow-md hover:shadow-lg cursor-pointer overflow-hidden transform hover:scale-105 transition-all"
+             onclick="openPopup(this.querySelector('img').src)">
+          <img src="images/SertifikatPKLKantorPajak2019.jpg" alt="Certificate 6" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-gray-800 text-lg">Internship Participant at KPP Pratama Jakarta Kalideres</h3>
+            <p class="text-gray-500 text-sm">Intern at KPP Pratama Jakarta Kalideres from July to August 2019</p>
+          </div>
+        </div>
+
+        <div class="flex-none w-72 bg-white rounded-xl shadow-md hover:shadow-lg cursor-pointer overflow-hidden transform hover:scale-105 transition-all"
+             onclick="openPopup(this.querySelector('img').src)">
+          <img src="images/SertifikatPKLPertamina2023.jpg" alt="Certificate 6" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-gray-800 text-lg">Internship Participants of PT Kilang Pertamina International RU VI Balongan</h3>
+            <p class="text-gray-500 text-sm">Interns at PT Kilang Pertamina Internasional RU VI Balongan from September to November 2023 were tasked with creating a web-based application for employee overtime reports.</p>
+          </div>
+        </div>
+
+        <div class="flex-none w-72 bg-white rounded-xl shadow-md hover:shadow-lg cursor-pointer overflow-hidden transform hover:scale-105 transition-all"
+             onclick="openPopup(this.querySelector('img').src)">
+          <img src="images/SertifikatADSEDataScience2023.jpg" alt="Certificate 6" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-gray-800 text-lg">SAP Analytics Cloud Training Session</h3>
+            <p class="text-gray-500 text-sm">participation in the ASEAN Data Science Explorers Mei 2023 Enablement Session</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Buttons -->
+      <button id="prevBtn"
+              class="absolute top-1/2 left-0 transform -translate-y-1/2 bg-purple-600 text-white px-3 py-2 rounded-full hover:bg-purple-700 shadow-md">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button id="nextBtn"
+              class="absolute top-1/2 right-0 transform -translate-y-1/2 bg-purple-600 text-white px-3 py-2 rounded-full hover:bg-purple-700 shadow-md">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+    </section>
+
+    <!-- Popup Modal -->
+<div id="imagePopup"
+     class="fixed inset-0 bg-black bg-opacity-80 flex justify-center items-center hidden z-50">
+  <img id="popupImg" src="" class="max-w-3xl max-h-[90vh] rounded-lg shadow-lg">
+  <button onclick="closePopup()" class="absolute top-6 right-6 text-white text-3xl font-bold">&times;</button>
+</div>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+  /* Hide scrollbar but keep scroll function */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+</style>
+
+<!-- Script for Slider -->
+<script>
+<!--const slider = document.getElementById('certificateSlider');-->
+const nextBtn = document.getElementById('nextBtn');
+const prevBtn = document.getElementById('prevBtn');
+
+nextBtn.addEventListener('click', () => {
+  slider.scrollBy({ left: 320, behavior: 'smooth' });
+});
+
+prevBtn.addEventListener('click', () => {
+  slider.scrollBy({ left: -320, behavior: 'smooth' });
+});
+
+// Popup
+function openPopup(src) {
+  document.getElementById('popupImg').src = src;
+  document.getElementById('imagePopup').classList.remove('hidden');
+}
+function closePopup() {
+  document.getElementById('imagePopup').classList.add('hidden');
+}
+</script>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8 text-center">
+        <h2 class="text-3xl font-bold text-gray-800 mb-6">Contact Me</h2>
+          <p class="text-gray-600 mb-12">
+            Feel free to reach out if you’d like to collaborate, ask questions, or just say hello!  
+            I’m always open to discussing new opportunities and creative ideas.
+          </p>
+
+    <!-- Contact Info -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
+      <div class="bg-gray-50 p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <i class="fas fa-envelope text-purple-600 text-3xl mb-4"></i>
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">Email</h3>
+        <p class="text-gray-600">fawazabdulaziz19@gmail.com</p>
+        <p class="text-gray-600">fawazbmc191001@gmail.com</p>
+      </div>
+
+      <div class="bg-gray-50 p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <i class="fas fa-phone-alt text-purple-600 text-3xl mb-4"></i>
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">Phone</h3>
+        <p class="text-gray-600">+62 812-8572-2558 / +62 888-1346-832</p>
+      </div>
+
+      <div class="bg-gray-50 p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <i class="fab fa-linkedin text-purple-600 text-3xl mb-4"></i>
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">LinkedIn</h3>
+        <a href="https://www.linkedin.com/in/fawaz-abdul-aziz-1bba82230/" 
+           target="_blank" 
+           class="text-purple-600 hover:underline">
+          linkedin.com/in/fawaz-abdul-aziz
+        </a>
+      </div>
+    </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <p>© 2025 <span id="footer-name">Fawaz191001</span>. All rights reserved.</p>
+        <div class="flex justify-center space-x-6 mt-4">
+          <a href="https://github.com/Fawaz191001" class="text-gray-400 hover:text-white transition-colors">GitHub</a>
+          <a href="https://x.com/Fawaz%20Abdul%20Aziz" class="text-gray-400 hover:text-white transition-colors">X</a>
+          <a href="https://instagram.com/fawaz_ok19" class="text-gray-400 hover:text-white transition-colors">Instagram</a>
+          <a href="https://www.youtube.com/@fawazabdulaziz19" class="text-gray-400 hover:text-white transition-colors">YouTube</a>
+          <a href="https://www.facebook.com/share/15d3xCCbqt/" class="text-gray-400 hover:text-white transition-colors">Facebook</a>
+          <a href="https://www.threads.com/@fwz_ziz19" class="text-gray-400 hover:text-white transition-colors">Threads</a>
+          <a href="https://t.me/FAA_191001" class="text-gray-400 hover:text-white transition-colors">Telegram</a>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Script eksternal -->
+  <script src="script.js"></script>
+</body>
+</html>
